@@ -24,7 +24,9 @@ cmake --build .
 # Change implementation and/or tests
 # ...
 
-# Rebuild Tarcog tests
+# If you add another test, configure the project with `cmake ..`, `cmake --build .` as described above.
+
+# Rebuild Tarcog tests 
 make --file=./src/Tarcog/Makefile Tarcog_tests/fast
 
 # Rerun tests (same command as above)
