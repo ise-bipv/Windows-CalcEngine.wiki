@@ -20,7 +20,7 @@ cmake --build .
 # Run Tarcog tests regarding forced ventilation
 ./src/Tarcog/Tarcog_tests --gtest_filter="*ForcedVentilation*"
 ```
-Change implementation and/or existing tests. Then run
+Change existing tests. Then run
 ```
 # Rebuild Tarcog tests 
 make --file=./src/Tarcog/Makefile Tarcog_tests/fast
@@ -28,7 +28,7 @@ make --file=./src/Tarcog/Makefile Tarcog_tests/fast
 # Rerun tests (same command as above)
 ./src/Tarcog/Tarcog_tests --gtest_filter="*ForcedVentilation*"
 ```
-If you add another test, run
+Change implementation and/or add another test, run
 ```
 # Configure the project and generate a native build system
 cmake ..
