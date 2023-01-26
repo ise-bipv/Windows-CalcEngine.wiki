@@ -26,7 +26,7 @@ Change existing tests. Then run
 make --file=./src/Tarcog/Makefile Tarcog_tests/fast
 
 # Rerun tests (same command as above)
-./src/Tarcog/Tarcog_tests --gtest_filter="*Ventilation*"
+./src/Tarcog/Tarcog_tests --gtest_filter="*GapBetween*"
 ```
 Change implementation and/or add another test, run
 ```
@@ -40,5 +40,5 @@ cmake --build .
 make --file=./src/Tarcog/Makefile Tarcog_tests/fast
 
 # Rerun tests (same command as above)
-./src/Tarcog/Tarcog_tests --gtest_filter="*Ventilation*"
+./src/Tarcog/Tarcog_tests --gtest_filter="*GapBetween*"
 ```
