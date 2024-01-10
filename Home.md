@@ -7,6 +7,13 @@ Getting started
 sudo apt-get update
 sudo apt-get install build-essential cmake
 
+# Install dependencies of Ceres Solver
+# See http://ceres-solver.org/installation.html#linux
+sudo apt-get install libgoogle-glog-dev libgflags-dev # google-glog + gflags
+sudo apt-get install libatlas-base-dev # Use ATLAS for BLAS & LAPACK
+sudo apt-get install libeigen3-dev # Eigen3
+sudo apt-get install libsuitesparse-dev # SuiteSparse (optional)
+
 # Create a build directory and navigate into it
 mkdir ./build
 cd ./build
