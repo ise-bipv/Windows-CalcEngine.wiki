@@ -54,6 +54,7 @@ If `cmake ..` fails and additional information is needed for debugging, then run
 cmake --log-level=TRACE --log-context --debug-output --trace ..
 ```
 If `cmake --build .` fails, run
-```cmake --build .  -- /verbosity:diagnostic /fl
+```
+cmake --build .  -- /verbosity:diagnostic /fl
 ```
 for additional information.
