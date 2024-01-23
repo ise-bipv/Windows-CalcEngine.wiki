@@ -51,7 +51,7 @@ make --file=./src/Tarcog/Makefile Tarcog_tests/fast
 ```
 If `cmake ..` fails and additional information is needed for debugging, then run 
 ```
-cmake --log-level=TRACE --log-context --debug-output --trace ..
+cmake -Wdev --log-level=TRACE --log-context --debug-output --trace ..
 ```
 If `cmake --build .` fails, run
 ```
