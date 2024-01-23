@@ -49,3 +49,4 @@ make --file=./src/Tarcog/Makefile Tarcog_tests/fast
 # Rerun tests (same command as above)
 ./src/Tarcog/Tarcog_tests --gtest_filter="*GapBetween*"
 ```
+If `cmake ..` fails and additional information is needed for debugging, then run `cmake --log-level=TRACE --log-context --debug-output --trace ..`. If `cmake --build .` fails, run `cmake --build .  -- /verbosity:diagnostic /fl` for additional information.
