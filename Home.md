@@ -55,3 +55,7 @@ If `cmake --build .` fails, run
 cmake --build .  -- /verbosity:diagnostic /fl
 ```
 for additional information.
+
+# Good Reads
+
+- [An Introduction to Modern CMake](https://cliutils.gitlab.io/modern-cmake/)
