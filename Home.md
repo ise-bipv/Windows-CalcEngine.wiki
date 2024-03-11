@@ -21,7 +21,7 @@ cmake -S . -B ./build
 cmake --build ./build
 
 # Run Tarcog tests regarding forced ventilation
-./build/src/Tarcog/Tarcog_tests --gtest_filter="*Ventilation*"
+./build/src/Tarcog/Tarcog_tests --gtest_filter="*Ventilated*"
 ```
 Change existing tests. Then run
 ```
@@ -29,7 +29,7 @@ Change existing tests. Then run
 make --file=./build/src/Tarcog/Makefile Tarcog_tests/fast
 
 # Rerun tests (same command as above)
-./build/src/Tarcog/Tarcog_tests --gtest_filter="*GapBetween*"
+./build/src/Tarcog/Tarcog_tests --gtest_filter="*Ventilated*"
 ```
 Change implementation and/or add another test, run
 ```
@@ -43,7 +43,7 @@ cmake --build ./build
 make --file=./build/src/Tarcog/Makefile Tarcog_tests/fast
 
 # Rerun tests (same command as above)
-./build/src/Tarcog/Tarcog_tests --gtest_filter="*GapBetween*"
+./build/src/Tarcog/Tarcog_tests --gtest_filter="*Ventilated*"
 ```
 If `cmake ..` fails and additional information is needed for debugging, then run 
 ```
